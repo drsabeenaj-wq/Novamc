@@ -1,0 +1,2 @@
+# Novamc
+A minecraft client 
